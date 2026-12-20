@@ -1,4 +1,3 @@
-
 name: Build CHACHA AI FACE SWITCH
 
 on:
@@ -21,14 +20,13 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-                - name: Set up Android
+      - name: Set up Android
         uses: android-actions/setup-android@v4
-      
 
       - name: Extract Android project
         run: |
           mkdir project
-          unzip -q CHACHA_AI_FACE_SWITCH_Android_Project\(2\).zip -d project
+          unzip -q 'CHACHA_AI_FACE_SWITCH_Android_Project(2).zip' -d project
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
